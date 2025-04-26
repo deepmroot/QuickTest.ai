@@ -39,7 +39,8 @@ function Login() {
         setTimeout(() => reject(new Error('Request timed out. Server may be unavailable.')), 5000)
       );
       
-      const fetchPromise = fetch('http://localhost:5001/api/auth/login', {
+      // Use relative URL for API call
+      const fetchPromise = fetch('/api/auth/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

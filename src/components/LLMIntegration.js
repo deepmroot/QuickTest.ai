@@ -126,7 +126,8 @@ const LLMIntegration = () => {
     
     setLoadingModels(true);
     try {
-      const response = await fetch('http://localhost:5001/api/llm/options', {
+      // Use relative URL for API call
+      const response = await fetch('/api/llm/options', {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -221,7 +222,8 @@ const LLMIntegration = () => {
       const formData = new FormData();
       formData.append('file', file);
 
-      const response = await fetch('http://localhost:5001/api/upload-file', {
+      // Use relative URL for API call
+      const response = await fetch('/api/upload-file', {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`
@@ -272,7 +274,8 @@ const LLMIntegration = () => {
     setSuccess('');
 
     try {
-      const response = await fetch('http://localhost:5001/api/generate-questions', {
+      // Use relative URL for API call
+      const response = await fetch('/api/generate-questions', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

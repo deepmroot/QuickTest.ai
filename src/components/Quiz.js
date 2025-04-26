@@ -79,14 +79,20 @@ function Quiz() {
 
   const checkAnswer = async (question, userAnswer) => {
     try {
-      const response = await fetch('http://localhost:5002/api/check-answer', {
+      // Use relative URL for API call and correct port/path
+      const response = await fetch('/api/check-answer', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
+          // Note: Authentication might be needed here depending on backend setup
+          // 'Authorization': `Bearer ${token}` 
         },
         body: JSON.stringify({
           question,
           userAnswer
+          // Pass model info if needed by backend
+          // modelProvider: 'ollama', 
+          // modelName: 'mistral:latest' 
         })
       });
 

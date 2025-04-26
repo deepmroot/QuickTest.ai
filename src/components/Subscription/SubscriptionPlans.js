@@ -38,7 +38,8 @@ function SubscriptionPlans() {
     setError('');
 
     try {
-      const response = await fetch('http://localhost:5001/api/payments/create-subscription', {
+      // Use relative URL for API call
+      const response = await fetch('/api/payments/create-subscription', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

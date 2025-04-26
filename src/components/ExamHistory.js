@@ -51,7 +51,8 @@ function ExamHistory() {
   const fetchExams = async () => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5001/api/exams/history', {
+      // Use relative URL for API call
+      const response = await fetch('/api/exams/history', {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -73,12 +74,15 @@ function ExamHistory() {
   };
 
   const handleStartExam = (examId) => {
+    // Fetch exam details using relative URL before navigating (optional, depends on Quiz component logic)
+    // Example: fetch(`/api/exams/${examId}`).then(...) 
     navigate(`/quiz?examId=${examId}`);
   };
 
   const handleCopyExam = async (examId) => {
     try {
-      const response = await fetch(`http://localhost:5001/api/exams/${examId}`, {
+      // Use relative URL for API call
+      const response = await fetch(`/api/exams/${examId}`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -90,8 +94,8 @@ function ExamHistory() {
         throw new Error(data.message || 'Failed to fetch exam details');
       }
 
-      // Create a copy of the exam
-      const copyResponse = await fetch('http://localhost:5001/api/exams/save', {
+      // Create a copy of the exam using relative URL
+      const copyResponse = await fetch('/api/exams/save', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -128,7 +132,8 @@ function ExamHistory() {
     if (!selectedExam) return;
 
     try {
-      const response = await fetch(`http://localhost:5001/api/exams/${selectedExam.id}`, {
+      // Use relative URL for API call
+      const response = await fetch(`/api/exams/${selectedExam.id}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`

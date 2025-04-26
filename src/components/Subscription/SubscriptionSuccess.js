@@ -34,8 +34,8 @@ function SubscriptionSuccess() {
           return;
         }
 
-        // Verify with backend
-        const response = await fetch('http://localhost:5001/api/payments/verify-session', {
+        // Verify with backend using relative URL
+        const response = await fetch('/api/payments/verify-session', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
