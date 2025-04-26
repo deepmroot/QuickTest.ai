@@ -47,7 +47,8 @@ function Register() {
         setTimeout(() => reject(new Error('Request timed out. Server may be unavailable.')), 5000)
       );
       
-      const fetchPromise = fetch('http://localhost:5001/api/auth/register', {
+      // Use relative URL for API call
+      const fetchPromise = fetch('/api/auth/register', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -74,7 +75,8 @@ function Register() {
       if (err.message.includes('timed out')) {
         // Try a fallback direct login instead
         try {
-          const loginResponse = await fetch('http://localhost:5001/api/auth/login', {
+          // Use relative URL for fallback login API call
+          const loginResponse = await fetch('/api/auth/login', {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',
