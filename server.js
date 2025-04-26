@@ -1974,8 +1974,9 @@ app.get('*', (req, res) => {
 
 // Only start the server if this script is run directly
 if (require.main === module) {
-  app.listen(5001, () => {
-    console.log('Server is running on port 5001');
+  const port = process.env.PORT || 5001; // Use Heroku's assigned port or 5001 locally
+  app.listen(port, () => {
+    console.log(`Server is running on port ${port}`);
   });
 }
 
