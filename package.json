@@ -14,8 +14,8 @@
     "eject": "react-scripts eject"
   },
   "engines": {
-    "node": "18.x", // Or your specific Node version (e.g., "20.x")
-    "npm": "9.x"   // Or your specific npm version
+    "node": "18.x",
+    "npm": "9.x"
   },
   "dependencies": {
     "@emotion/react": "^11.11.4",
