@@ -1,0 +1,114 @@
+[
+  {
+    "type": "mcq",
+    "question": "Which component is responsible for managing the lifecycle of an Activity?",
+    "options": ["Intent", "Context", "ActivityManager", "RecyclerView"],
+    "correctAnswer": "ActivityManager",
+    "points": 2
+  },
+  {
+    "type": "mcq",
+    "question": "What is the primary purpose of a Fragment in Android?",
+    "options": ["To create background services", "To handle user authentication", "To create modular UI components", "To manage database operations"],
+    "correctAnswer": "To create modular UI components",
+    "points": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Which layout manager is best suited for a scrollable list of items with complex item layouts?",
+    "options": ["LinearLayout", "RecyclerView", "ListView", "GridLayout"],
+    "correctAnswer": "RecyclerView",
+    "points": 2
+  },
+  {
+    "type": "mcq",
+    "question": "What is the purpose of an Intent Filter in Android?",
+    "options": ["To filter database queries", "To specify which components can handle an implicit intent", "To manage thread priorities", "To handle service lifecycle"],
+    "correctAnswer": "To specify which components can handle an implicit intent",
+    "points": 2
+  },
+  {
+    "type": "fill",
+    "question": "The ______ is responsible for converting Java bytecode into native machine code.",
+    "correctAnswer": "Android Runtime",
+    "keywords": ["Android", "Runtime"],
+    "points": 3
+  },
+  {
+    "type": "fill",
+    "question": "______ is used to store small key-value pairs persistently in Android.",
+    "correctAnswer": "SharedPreferences",
+    "keywords": ["SharedPreferences"],
+    "points": 3
+  },
+  {
+    "type": "fill",
+    "question": "A ______ service runs in the background and can be killed by the system when resources are low.",
+    "correctAnswer": "Background",
+    "keywords": ["Background"],
+    "points": 3
+  },
+  {
+    "type": "fill",
+    "question": "The ______ method is called when an Activity becomes visible to the user.",
+    "correctAnswer": "onResume",
+    "keywords": ["onResume"],
+    "points": 3
+  },
+  {
+    "type": "short",
+    "question": "Explain how an explicit intent differs from an implicit intent.",
+    "correctAnswer": "Explicit intents specify the exact component to start; implicit intents declare a general action.",
+    "keywords": ["explicit", "implicit", "component", "action"],
+    "points": 5
+  },
+  {
+    "type": "short",
+    "question": "Describe the relationship between Fragments and Activities.",
+    "correctAnswer": "Fragments are modular UI components that can be combined within Activities. They have their own lifecycle but are dependent on their host Activity.",
+    "keywords": ["fragments", "activities", "lifecycle", "modular"],
+    "points": 5
+  },
+  {
+    "type": "short",
+    "question": "Explain the purpose of Broadcast Receivers in Android.",
+    "correctAnswer": "Broadcast Receivers allow apps to respond to system-wide events and custom broadcasts. They can be registered statically in the manifest or dynamically in code.",
+    "keywords": ["broadcast", "receivers", "system", "events"],
+    "points": 5
+  },
+  {
+    "type": "short",
+    "question": "What is the difference between a Foreground Service and a Background Service?",
+    "correctAnswer": "Foreground Services show a persistent notification and have higher priority, while Background Services run silently and can be killed by the system.",
+    "keywords": ["foreground", "background", "notification", "priority"],
+    "points": 5
+  },
+  {
+    "type": "long",
+    "question": "Write the XML code for a vertical LinearLayout containing three Buttons with equal weight.",
+    "correctAnswer": "<LinearLayout\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\">\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 1\" />\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 2\" />\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 3\" />\n</LinearLayout>",
+    "keywords": ["linearlayout", "orientation", "button", "layout_weight"],
+    "points": 5
+  },
+  {
+    "type": "long",
+    "question": "Write code to implement a custom Broadcast Receiver that listens for a custom action.",
+    "correctAnswer": "public class CustomReceiver extends BroadcastReceiver {\n    @Override\n    public void onReceive(Context context, Intent intent) {\n        String action = intent.getAction();\n        if (\"com.example.CUSTOM_ACTION\".equals(action)) {\n            // Handle the broadcast\n        }\n    }\n}\n\n// Registration in Activity:\nIntentFilter filter = new IntentFilter(\"com.example.CUSTOM_ACTION\");\nregisterReceiver(receiver, filter);",
+    "keywords": ["broadcast", "receiver", "onReceive", "IntentFilter"],
+    "points": 5
+  },
+  {
+    "type": "long",
+    "question": "Implement a basic AsyncTask to perform a background operation and update the UI.",
+    "correctAnswer": "private class MyAsyncTask extends AsyncTask<String, Integer, String> {\n    @Override\n    protected String doInBackground(String... params) {\n        // Background work\n        return \"Result\";\n    }\n    \n    @Override\n    protected void onPostExecute(String result) {\n        // Update UI with result\n    }\n}",
+    "keywords": ["AsyncTask", "doInBackground", "onPostExecute"],
+    "points": 5
+  },
+  {
+    "type": "long",
+    "question": "Write code to implement a simple Service with notification channel for Android 8.0 and above.",
+    "correctAnswer": "public class MyService extends Service {\n    private static final String CHANNEL_ID = \"MyServiceChannel\";\n    \n    @Override\n    public void onCreate() {\n        super.onCreate();\n        createNotificationChannel();\n    }\n    \n    private void createNotificationChannel() {\n        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {\n            NotificationChannel channel = new NotificationChannel(\n                CHANNEL_ID,\n                \"My Service Channel\",\n                NotificationManager.IMPORTANCE_DEFAULT\n            );\n            NotificationManager manager = getSystemService(NotificationManager.class);\n            manager.createNotificationChannel(channel);\n        }\n    }\n}",
+    "keywords": ["Service", "NotificationChannel", "onCreate"],
+    "points": 5
+  }
+] 

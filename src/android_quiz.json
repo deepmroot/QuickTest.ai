@@ -1,0 +1,61 @@
+[
+  {
+    "type": "mcq",
+    "question": "What is the primary purpose of a Fragment in Android?",
+    "options": [
+      "To create background services",
+      "To handle user authentication",
+      "To create modular UI components",
+      "To manage database operations"
+    ],
+    "correctAnswer": "To create modular UI components",
+    "points": 2
+  },
+  {
+    "type": "mcq",
+    "question": "Which layout manager is best suited for a scrollable list of items with complex item layouts?",
+    "options": [
+      "LinearLayout",
+      "RecyclerView",
+      "ListView",
+      "GridLayout"
+    ],
+    "correctAnswer": "RecyclerView",
+    "points": 2
+  },
+  {
+    "type": "fill",
+    "question": "The ______ is responsible for converting Java bytecode into native machine code.",
+    "correctAnswer": "Android Runtime",
+    "keywords": ["Android", "Runtime"],
+    "points": 3
+  },
+  {
+    "type": "fill",
+    "question": "______ is used to store small key-value pairs persistently in Android.",
+    "correctAnswer": "SharedPreferences",
+    "keywords": ["SharedPreferences"],
+    "points": 3
+  },
+  {
+    "type": "short",
+    "question": "Explain how an explicit intent differs from an implicit intent.",
+    "correctAnswer": "Explicit intents specify the exact component to start; implicit intents declare a general action.",
+    "keywords": ["explicit", "implicit", "component", "action"],
+    "points": 5
+  },
+  {
+    "type": "short",
+    "question": "Describe the relationship between Fragments and Activities.",
+    "correctAnswer": "Fragments are modular UI components that can be combined within Activities. They have their own lifecycle but are dependent on their host Activity.",
+    "keywords": ["fragments", "activities", "lifecycle", "modular"],
+    "points": 5
+  },
+  {
+    "type": "long",
+    "question": "Write the XML code for a vertical LinearLayout containing three Buttons with equal weight.",
+    "correctAnswer": "<LinearLayout\n    android:layout_width=\"match_parent\"\n    android:layout_height=\"match_parent\"\n    android:orientation=\"vertical\">\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 1\" />\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 2\" />\n    \n    <Button\n        android:layout_width=\"match_parent\"\n        android:layout_height=\"0dp\"\n        android:layout_weight=\"1\"\n        android:text=\"Button 3\" />\n</LinearLayout>",
+    "keywords": ["linearlayout", "orientation", "button", "layout_weight"],
+    "points": 5
+  }
+] 

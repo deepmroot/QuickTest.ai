@@ -1,0 +1,30 @@
+# Dependencies
+/node_modules
+
+# Temporary Uploads
+/uploads
+
+# Build output
+/build
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env*.local
+
+# Optional Editor directories
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.DS_Store
